@@ -1,0 +1,35 @@
+name: uhi-wuhan
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - gdal
+  - rasterio
+  - geopandas
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - shapely
+  - pyproj
+  - pyogrio
+  - xarray
+  - rioxarray
+  - pip
+  - pip:
+      - fastapi
+      - uvicorn[standard]
+      - pydantic-settings
+      - python-multipart
+      - passlib[bcrypt]
+      - python-jose[cryptography]
+      - sqlalchemy
+      - psycopg
+      - geoalchemy2
+      - alembic
+      - celery
+      - redis
+      - minio
+      - pytest
+      - pytest-asyncio
+      - httpx
